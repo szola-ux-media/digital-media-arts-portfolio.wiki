@@ -19,7 +19,7 @@ My background in a nutshell! &#128578;
 ### To content production for Marketing
 &nbsp; &nbsp; &nbsp; Design has always been my passion.
 
-&nbsp; &nbsp; &nbsp; Recently, I pivoted to focus on the creative side of digital projects, to help companies with marketing initiatives and audience engagement goals.
+&nbsp; &nbsp; &nbsp; Recently, I invested in focusing on the creative side of digital projects, to help companies with marketing initiatives and audience engagement goals by creating quality content.
 
 
 ### Software
