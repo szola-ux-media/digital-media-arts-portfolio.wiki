@@ -1,5 +1,5 @@
 ### Hi! I'm a freelance video editor, graphic artist and digital content producer. 
-I'm new to video and graphic production as of 2024, but I have 10+ years of digital & software development and management experience for web, mobile and desktop applications.  \
+I'm new to video and graphic production as of 2024, but I have 10+ years of digital & software development and management experience for web, mobile and desktop applications for dozens of SMB's (small and mid-sized businesses).  \
 \
 I also do **technical writing**, **documentation** and **copy editing**.
 
