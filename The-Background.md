@@ -8,13 +8,13 @@ My background in a nutshell! &#128578;
 ### To the web
 &nbsp; &nbsp; &nbsp; After I moved into the web space around 2010, I was:
 
-&nbsp; &nbsp; &nbsp; ⬩ a software developer (RoR / LAPP / LEMP / open-source were my areas of interest), 
+&nbsp; &nbsp; &nbsp; ⬩ a software developer (PHP, Cake, RoR / LAPP / LEMP / open-source were my areas of interest), 
 
 &nbsp; &nbsp; &nbsp; ⬩ then a Technical Project Manager, 
 
 &nbsp; &nbsp; &nbsp; ⬩ then UX Strategist, Business Analyst and Product Owner. 
  
-&nbsp; &nbsp; &nbsp;  I've managed and delivered dozens of software projects, for many agencies from Los Angeles to Manhattan, as well as with direct clients.
+&nbsp; &nbsp; &nbsp;  I've built, managed and delivered dozens of software projects, for many agencies from Los Angeles to Manhattan, as well as with direct clients.
 
 ### To content production for Marketing
 &nbsp; &nbsp; &nbsp; Design has always been my passion.
