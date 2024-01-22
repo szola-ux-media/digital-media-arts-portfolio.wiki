@@ -4,7 +4,12 @@
 
 #### Demo Reel
 
-My first demo reel, for Video Production I course (see below). Made entirely using Adobe Premiere Pro. Shot on a 2017 low-end hand-held camera phone. Course emphasis was on video production and story-telling, not equipment.  
+
+https://github.com/szola-ux-media/digital-media-arts-portfolio/assets/155007494/1086186d-6d72-4efb-8a7e-cec2a21e9fb1
+
+
+
+My first demo reel, for Video Production I course (see below). Edited in Adobe Premiere Pro. Shot on a 2017 low-end hand-held camera phone. Course emphasis was on video production and story-telling, not equipment.  
 
 
 ### 2023 
