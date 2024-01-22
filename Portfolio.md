@@ -9,7 +9,7 @@ https://github.com/szola-ux-media/digital-media-arts-portfolio/assets/155007494/
 
 
 
-My first demo reel, for Video Production I course (see below). Edited in Adobe Premiere Pro. Shot on a 2017 low-end hand-held camera phone. Course emphasis was on video production and story-telling, not equipment.  
+My first and student demo reel, for my Video Production I course (see below). Edited in Adobe Premiere Pro. Shot on a 2017 low-end hand-held camera phone. Course emphasis was on video production and story-telling, not equipment.  
 
 
 ### 2023 
