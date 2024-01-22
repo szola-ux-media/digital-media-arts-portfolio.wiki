@@ -1,6 +1,8 @@
-My background in a nutshell &#128578;
+My background in a nutshell! &#128578;
 
-### From software engineer (B.S. in Computer Science from Carnegie Mellon University)
+### From software engineer 
+&nbsp; &nbsp; &nbsp; After getting my B.S. in Computer Science from Carnegie Mellon University,
+
 &nbsp; &nbsp; &nbsp; I started as a software engineer, quantitative analyst & researcher in investment management.
 
 ### To the web
@@ -15,9 +17,14 @@ My background in a nutshell &#128578;
 &nbsp; &nbsp; &nbsp;  I've managed and delivered dozens of software projects, for many agencies from Los Angeles to Manhattan, as well as with direct clients.
 
 ### To content production for Marketing
-Design has always been my passion.
-Recently, I pivoted to focus on the creative side of digital projects, to help companies with marketing initiatives and audience engagement goals.
+&nbsp; &nbsp; &nbsp; Design has always been my passion.
 
-For a complete resume, please contact me at info @ uitoygrid.com.
+&nbsp; &nbsp; &nbsp; Recently, I pivoted to focus on the creative side of digital projects, to help companies with marketing initiatives and audience engagement goals.
+
+
+### Software
+I've managed and/or implemented Wordpress, Drupal, Magento 1, Magento 2, Shopify, ZNode, custom OMS in C#, custom CMS in Ruby on Rails, custom enterprise B2B in RoR / C#, custom frontend applications, Windows app, native iPhone app, hybrid mobile apps, and more, as well as numerous 3rd party integrations including ERP's, API's, payment processing ... and more! This doesn't include the numerous web and mobile applications I helped prototype, design and iterate as a UX Strategist and/or Software Business Analyst. 
+
+📧 For a complete resume, please contact me at _**info @ uitoygrid . com**_.
 
 Szola UX Media
