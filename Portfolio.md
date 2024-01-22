@@ -1,4 +1,11 @@
-Hi! I'm a freelance/contract video and graphics content producer. Szola UX Media. 
+**Hi! I'm a freelance/contract video and graphics content producer.** Szola UX Media. 
+
+:us: Proud to be a US Citizen. Based in New Jersey, located conveniently in the Philadelphia and New York City Metro Areas.
+
+#### Demo Reel
+
+My first demo reel, for Video Production I course (see below). Made entirely using Adobe Premiere Pro. Shot on a 2017 low-end hand-held camera phone. Course emphasis was on video production and story-telling, not equipment.  
+
 
 ### 2023 
 **Education**: Professional Certificate in _Multimedia Arts_ \
@@ -19,9 +26,7 @@ Average Grade: **A** (94.2%) \
 
 ### Video Editing & Video Production
 
-#### Demo Reel
-
-Made entirely using Adobe Premiere Pro. Shot on a 2017 low-end hand-held phone camera. Emphasis was on video production and story-telling, not equipment.
+Demo Reel shown above.
 
 ---
 ### Motion Graphics 
@@ -32,7 +37,11 @@ Made entirely using Adobe Premiere Pro. Shot on a 2017 low-end hand-held phone c
     <th>Assigment</th><th>Work Sample</th><th>Comment</th>
   </tr>
   <tr>
-    <td> TV Bumper with rotoscoped element </td><td>Awesome</td><td>Foo</td></tr>
+    <td> TV Bumper with rotoscoped element </td><td>
+
+https://github.com/szola-ux-media/digital-media-arts-portfolio/assets/155007494/0a501ff7-002b-458e-a297-4addff244058
+
+ </td><td>Foo</td></tr>
   </tr>
   <tr>
     <td>Albert Einstein</td><td>Nearly as awesome</td>
