@@ -1,4 +1,4 @@
-# Portfolio: Digital Media Arts 
+Hi! I'm a freelance/contract video and graphics content producer. Szola UX Media. 
 
 ### 2023 
 **Education**: Professional Certificate in _Multimedia Arts_ \
@@ -57,7 +57,7 @@ Ad for Hawaiian Airlines using specified copy and design elements
 
 ---
 
-#### 2004 - 2012
+### 2004 - 2012
 Continuing Education courses in art and design: \
 &nbsp; &#128142; Maryland Institute College of Art, Baltimore, MD &nbsp; &#128142; Otis College of Art & Design, Los Angeles, CA
  
