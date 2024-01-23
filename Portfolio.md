@@ -1,6 +1,6 @@
 **Hi! I'm a freelance/contract video and graphics content producer.** Szola UX Media. 
 
-:us: Proud to be a US Citizen :us:  Based in New Jersey, located conveniently in the Philadelphia and New York City Metro Areas.
+:us: Proud to be a US Citizen :us:  Based in New Jersey, conveniently located in the Philadelphia and New York City Metro Areas.
 
 #### Student Demo Reel
 
@@ -9,7 +9,7 @@ https://github.com/szola-ux-media/digital-media-arts-portfolio/assets/155007494/
 
 
 
-My first demo reel, for my Video Production I course (see below). Edited in Adobe Premiere Pro. Shot on a 2017 low-end hand-held camera phone. Course emphasis was on video production and story-telling, not equipment. _Please note this was my first attempt at video production work of any kind._
+My first demo reel, for my Video Production I course (see below). Edited in Adobe Premiere Pro. Shot on a 2017 low-end hand-held Sony camera phone. Course emphasis was on video production and story-telling, not equipment. _Please note this was my first attempt at video production work of any kind._
 
 
 ### 2023 
@@ -17,7 +17,7 @@ My first demo reel, for my Video Production I course (see below). Edited in Adob
 Rutgers University, New Jersey. Completed December 2023. \
 Average Grade: **A** (94.2%) \
 \
-**Coursework Skills**: Adobe Photoshop, Premiere Pro, After Effects
+**Coursework Skills**: Adobe Creative Cloud; Photoshop, Premiere Pro, After Effects
 
 * Typography I
 * Intro to Motion
@@ -31,11 +31,11 @@ Average Grade: **A** (94.2%) \
 
 ### Video Editing & Video Production
 
-Demo Reel shown above.
+Student Demo Reel shown [above](https://github.com/szola-ux-media/digital-media-arts-portfolio/wiki/Portfolio/_edit#student-demo-reel).
 
 <table>
   <tr>
-    <th>Assigment</th><th>Work Sample</th><th>Comment</th>
+    <th>Assignment</th><th>Work Sample</th><th>Comment</th>
   </tr>
   <tr>
     <td> Assignment: Editing to rhythm - syncing video to music </td><td>
@@ -50,9 +50,9 @@ add video here
     <td>Video edited for social media channels Tik Tok & Facebook</td>
   </tr>
 <tr>
-    <td>Assignment:  </td>
+    <td>Assignment: Edit provided clips to match specified script </td>
     <td>Video goes here</td>
-    <td>Video edited for social media channels Tik Tok & Facebook</td>
+    <td>Various video and audio clips were provided. Here is the script. I modified this into a message to not feed wild animals.</td>
   </tr>
 
 </table>
@@ -74,7 +74,7 @@ https://github.com/szola-ux-media/digital-media-arts-portfolio/assets/155007494/
  </td><td>Foo</td></tr>
   </tr>
   <tr>
-    <td>Music video with graphic elements synced to music</td><td>Video goes here</td><td>Rotoscoped element taken from video shot on iPhone</td>
+    <td>"Music video" with graphic elements synced to music</td><td>Valentine's Day advertising content. Video goes here</td><td>Rotoscoped element taken from video shot on iPhone.  </td>
   </tr>
 
 </table>
@@ -84,6 +84,11 @@ https://github.com/szola-ux-media/digital-media-arts-portfolio/assets/155007494/
 
 #### Procreate
 _Examples forthcoming_
+
+#### Hand-made animations 
+Assignment: Develop a simple storyline of a flour sack using the Principles of Animation, and create a hand-drawn "pencil test" animation of that story.
+
+Assignment: Create a short gif utilizing the principles of motion. I created this using a needle-felted project. (Fiber arts is one of my hobbies.)
  
 ### Image Editing / Adobe Photoshop
 
@@ -97,7 +102,7 @@ Assignment: \
 Ad for Hawaiian Airlines using specified copy and design elements 
 
 Assignment: \
-"Multiplicity" image composting
+"Multiplicity" image compositing
 
 ---
 
