@@ -1,15 +1,15 @@
 **Hi! I'm a freelance/contract video and graphics content producer.** Szola UX Media. 
 
-:us: Proud to be a US Citizen. Based in New Jersey, located conveniently in the Philadelphia and New York City Metro Areas.
+:us: Proud to be a US Citizen :us:  Based in New Jersey, located conveniently in the Philadelphia and New York City Metro Areas.
 
-#### Demo Reel
+#### Student Demo Reel
 
 
 https://github.com/szola-ux-media/digital-media-arts-portfolio/assets/155007494/1086186d-6d72-4efb-8a7e-cec2a21e9fb1
 
 
 
-My first and student demo reel, for my Video Production I course (see below). Edited in Adobe Premiere Pro. Shot on a 2017 low-end hand-held camera phone. Course emphasis was on video production and story-telling, not equipment.  
+My first demo reel, for my Video Production I course (see below). Edited in Adobe Premiere Pro. Shot on a 2017 low-end hand-held camera phone. Course emphasis was on video production and story-telling, not equipment. _Please note this was my first attempt at video production work of any kind._
 
 
 ### 2023 
@@ -33,6 +33,31 @@ Average Grade: **A** (94.2%) \
 
 Demo Reel shown above.
 
+<table>
+  <tr>
+    <th>Assigment</th><th>Work Sample</th><th>Comment</th>
+  </tr>
+  <tr>
+    <td> Assignment: Editing to rhythm - syncing video to music </td><td>
+
+add video here
+
+ </td><td>Sales video of horse. Video created from clips shot on iPhone and low-end Sony, sync'ed to music.</td></tr>
+  </tr>
+  <tr>
+    <td>Commercial work: social media version of sales video for horse </td>
+    <td>Video goes here</td>
+    <td>Video edited for social media channels Tik Tok & Facebook</td>
+  </tr>
+<tr>
+    <td>Assignment:  </td>
+    <td>Video goes here</td>
+    <td>Video edited for social media channels Tik Tok & Facebook</td>
+  </tr>
+
+</table>
+
+
 ---
 ### Motion Graphics 
 #### Adobe After Effects
@@ -49,25 +74,30 @@ https://github.com/szola-ux-media/digital-media-arts-portfolio/assets/155007494/
  </td><td>Foo</td></tr>
   </tr>
   <tr>
-    <td>Albert Einstein</td><td>Nearly as awesome</td>
+    <td>Music video with graphic elements synced to music</td><td>Video goes here</td><td>Rotoscoped element taken from video shot on iPhone</td>
   </tr>
+
 </table>
 
  
 
 
 #### Procreate
+_Examples forthcoming_
  
 ### Image Editing / Adobe Photoshop
 
 Assignment: \
-"Photosafari" Poster of a real or imagined location for photo shoots
+"Photosafari" poster of a real or imagined location for photographers
 
 Assignment: \
-Movie poster for a fictitious movie
+Movie poster for a fictitious movie, using colorization of a black & white image
 
 Assignment: \
 Ad for Hawaiian Airlines using specified copy and design elements 
+
+Assignment: \
+"Multiplicity" image composting
 
 ---
 
