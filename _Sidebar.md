@@ -5,7 +5,7 @@ I'm entry-level at video and graphic production as of 2024, but I have 10+ years
 I also do **technical writing**, **documentation** and **copy editing**.
 
 #### I started off as a software engineer (B.S. in Computer Science)
-and then moved into the web space around 2010. Read about [my path and background](https://github.com/szola-ux-media/digital-media-arts-portfolio/wiki/The-Background).
+... and then moved into the web space around 2010. Read about [my path and background](https://github.com/szola-ux-media/digital-media-arts-portfolio/wiki/The-Background).
 
 
 Thank you for checking out my portfolio! Contact me at info @ uitoygrid.com. 
