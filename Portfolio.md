@@ -104,6 +104,11 @@ Ad for Hawaiian Airlines using specified copy and design elements
 Assignment: \
 "Multiplicity" image compositing
 
+### Typography
+Assignment: Express the word using a font
+
+Assignment: Create a book cover using only text and no images
+
 ---
 
 ### 2004 - 2012
