@@ -73,8 +73,12 @@ https://github.com/szola-ux-media/digital-media-arts-portfolio/assets/155007494/
 
  </td><td>Foo</td></tr>
   </tr>
+
   <tr>
     <td>"Music video" with graphic elements synced to music</td><td>Valentine's Day advertising content. Video goes here</td><td>Rotoscoped element taken from video shot on iPhone.  </td>
+  </tr>
+<tr>
+    <td>Clean-up rotoscoping</td><td>  Video goes here</td><td>Cut out the 2 foreground characters and add an object of your choice to enhance the story (surfboard, in this case). </td>
   </tr>
 
 </table>
@@ -86,9 +90,11 @@ https://github.com/szola-ux-media/digital-media-arts-portfolio/assets/155007494/
 _Examples forthcoming_
 
 #### Hand-made animations 
-Assignment: Develop a simple storyline of a flour sack using the Principles of Animation, and create a hand-drawn "pencil test" animation of that story.
+Assignment: \
+Develop a simple storyline of a flour sack using the Principles of Animation, and create a hand-drawn "pencil test" animation of that story.
 
-Assignment: Create a short gif utilizing the principles of motion. I created this using a needle-felted project. (Fiber arts is one of my hobbies.)
+Assignment: \
+Create a short gif utilizing the principles of motion. I created this using a needle-felted project. (Fiber arts is one of my hobbies.)
  
 ### Image Editing / Adobe Photoshop
 
@@ -105,9 +111,11 @@ Assignment: \
 "Multiplicity" image compositing
 
 ### Typography
-Assignment: Express the word using a font
+Assignment: \
+Express the word using a font
 
-Assignment: Create a book cover using only text and no images
+Assignment: \
+Create a book cover using only text and no images
 
 ---
 
