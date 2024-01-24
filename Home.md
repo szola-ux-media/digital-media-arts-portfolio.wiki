@@ -10,4 +10,6 @@
  
 <img src="https://github.com/szola-ux-media/digital-media-arts-portfolio/assets/155007494/a9b4d738-f21d-4942-9703-83396a7730c8" width="400">
 
-[See the 2023 Digital Media Art portfolio here](https://github.com/szola-ux-media/digital-media-arts-portfolio/wiki/Portfolio)
+Adobe Creative Cloud, Photoshop, Premiere Pro, After Effects
+
+[See my 2023 Digital Media Art portfolio here](https://github.com/szola-ux-media/digital-media-arts-portfolio/wiki/Portfolio)
