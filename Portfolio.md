@@ -2,20 +2,18 @@
 
 :us: Proud to be a US Citizen :us:  Based in New Jersey, conveniently located in the Philadelphia and New York City Metro Areas.
 
----
+### 2023 
+
 This is my student portfolio as I just finished my certificate in Multimedia Arts on Dec 24, 2023.
 
 #### Student Demo Reel
 
-
 https://github.com/szola-ux-media/digital-media-arts-portfolio/assets/155007494/1086186d-6d72-4efb-8a7e-cec2a21e9fb1
-
-
 
 My first demo reel, for my Video Production I course (see below). Edited in Adobe Premiere Pro. Shot on a 2017 low-end hand-held Sony camera phone. Course emphasis was on video production and story-telling, not equipment. _Please note this was my first attempt at video production work of any kind._
 
+---
 
-### 2023 
 **Education**: Professional Certificate in _Multimedia Arts_ \
 Rutgers University, New Jersey. Completed December 2023. \
 Average Grade: **A** (94.2%) \
@@ -102,7 +100,7 @@ Create a short gif utilizing the principles of motion. I created this using a ne
 ### Image Editing / Adobe Photoshop
 
 Assignment: \
-"Photosafari" poster of a real or imagined location for photographers
+"Photosafari" poster of an imagined location for photographers
 
 Assignment: \
 Movie poster for a fictitious movie, using colorization of a black & white image
