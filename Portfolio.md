@@ -52,7 +52,7 @@ add video here
   </tr>
 <tr>
     <td>Assignment: Edit provided clips to match specified script </td>
-    <td>Video goes here</td>
+    <td> https://vimeo.com/manage/videos/908391339</td>
     <td>Various video and audio clips were provided. Here is the script. I modified this into a message to not feed wild animals.</td>
   </tr>
 
