@@ -51,14 +51,12 @@ add video here
     <td>Video edited for social media channels Tik Tok & Facebook</td>
   </tr>
 <tr>
-    <td>Assignment: Edit provided clips to match specified script </td>
-    <td> 
-
-video goes here
-
-    </td>
-    <td>Various video and audio clips were provided. Here is the script. I modified this into a message to not feed wild animals.</td>
-  </tr>
+    <td>Assignment: Edit video and audio clips to meet the script shown here. A series of video clips were provided, as were links to free soundtracks. </td>
+    <td> video goes here    </td>
+    <td>
+I edited the provided video files, found suitable soundtracks and layered those audio files.
+Additionally, using artistic license, I re-interpreted (modified) this script to become an original editorial message about not feeding wild animals.</td>
+</tr>
 
 </table>
 
@@ -108,6 +106,7 @@ Create a short gif utilizing the principles of motion. I created this using a ne
 
 Assignment: \
 "Photosafari" poster of an imagined location for photographers 
+Shoot and use own photos, and the following provided assets: logo, image of camera lens.
 
 <img src="https://github.com/szola-ux-media/digital-media-arts-portfolio/assets/155007494/39e3f2a6-bf0c-434a-b40c-2de9d6b18cbc" width="600">
 
@@ -118,7 +117,8 @@ Movie poster for a fictitious movie, using colorization of a black & white image
 
 
 Assignment: \
-Ad for Hawaiian Airlines using specified copy and design elements 
+Create an ad with the following required elements for Hawaiian Airlines: photo of plane from Hawaiian Airlines fleet, photo from a specific location in Hawaii, photo from a specific location in Los Angeles, and provided logo and copy.
+2 options provided.
 
 <img src="https://github.com/szola-ux-media/digital-media-arts-portfolio/assets/155007494/5a381b31-584d-49a7-9dc4-931d6c5fc4cc" width="600">
 
@@ -126,6 +126,8 @@ Ad for Hawaiian Airlines using specified copy and design elements
 
 Assignment: \
 "Multiplicity" image compositing
+
+Assignment: 4 images of yourself, telling a story of action. Shoot and use own photos.
 
 <img src="https://github.com/szola-ux-media/digital-media-arts-portfolio/assets/155007494/2e338033-4fba-44ba-ba99-096e2c68e7e2" width="600">
 
