@@ -52,11 +52,18 @@ add video here
   </tr>
 <tr>
     <td>Assignment: Edit provided clips to match specified script </td>
-    <td> https://vimeo.com/manage/videos/908391339</td>
+    <td> 
+
+video goes here
+
+    </td>
     <td>Various video and audio clips were provided. Here is the script. I modified this into a message to not feed wild animals.</td>
   </tr>
 
 </table>
+
+
+ 
 
 
 ---
@@ -100,16 +107,27 @@ Create a short gif utilizing the principles of motion. I created this using a ne
 ### Image Editing / Adobe Photoshop
 
 Assignment: \
-"Photosafari" poster of an imagined location for photographers
+"Photosafari" poster of an imagined location for photographers 
+
+<img src="https://github.com/szola-ux-media/digital-media-arts-portfolio/assets/155007494/39e3f2a6-bf0c-434a-b40c-2de9d6b18cbc" width="600">
 
 Assignment: \
 Movie poster for a fictitious movie, using colorization of a black & white image
 
+<img src="https://github.com/szola-ux-media/digital-media-arts-portfolio/assets/155007494/c726c2b4-c883-4820-8561-c961358d0fd3" width="600">
+
+
 Assignment: \
 Ad for Hawaiian Airlines using specified copy and design elements 
 
+<img src="https://github.com/szola-ux-media/digital-media-arts-portfolio/assets/155007494/5a381b31-584d-49a7-9dc4-931d6c5fc4cc" width="600">
+
+<img src="https://github.com/szola-ux-media/digital-media-arts-portfolio/assets/155007494/a3edde0b-1872-4dd0-b62b-0dd86130caf5" width="600">
+
 Assignment: \
 "Multiplicity" image compositing
+
+<img src="https://github.com/szola-ux-media/digital-media-arts-portfolio/assets/155007494/2e338033-4fba-44ba-ba99-096e2c68e7e2" width="600">
 
 ### Typography
 Assignment: \
@@ -124,6 +142,14 @@ Express the word using a font
 
 Assignment: \
 Create a book cover using only text and no images
+
+![cavendish levade](https://github.com/szola-ux-media/digital-media-arts-portfolio/assets/155007494/0af4712d-e99f-40b5-9437-0df9d1ea2028)
+
+ 
+![originalbook](https://github.com/szola-ux-media/digital-media-arts-portfolio/assets/155007494/7bb8eb1b-9fc7-42f9-93c1-949a8301aba4)
+
+
+![Szola_UX_Media-Typog-digitalmedia-sample4](https://github.com/szola-ux-media/digital-media-arts-portfolio/assets/155007494/6c092617-64ac-4872-a7f7-0efa23b766f1)
 
 ---
 
