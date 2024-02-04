@@ -12,6 +12,9 @@ https://github.com/szola-ux-media/digital-media-arts-portfolio/assets/155007494/
 
 My first demo reel, for my Video Production I course (see below). Edited in Adobe Premiere Pro. Shot on a 2017 low-end hand-held Sony camera phone. Course emphasis was on video production and story-telling, not equipment. _Please note this was my first attempt at video production work of any kind._
 
+
+
+
 ---
 
 **Education**: Professional Certificate in _Multimedia Arts_ \
@@ -81,10 +84,16 @@ https://github.com/szola-ux-media/digital-media-arts-portfolio/assets/155007494/
   </tr>
 
   <tr>
-    <td>"Music video" with graphic elements synced to music</td><td>Valentine's Day advertising content. Video goes here</td><td>Rotoscoped element taken from video shot on iPhone.  </td>
+    <td>"Music video" with graphic elements synced to music</td><td> 
+
+https://github.com/szola-ux-media/digital-media-arts-portfolio/assets/155007494/75d36166-67f0-47fd-add7-25c25f8e8133
+
+</td><td>Rotoscoped element taken from video shot on iPhone.  </td>
   </tr>
 <tr>
-    <td>Clean-up rotoscoping</td><td>  Video goes here</td><td>Cut out the 2 foreground characters and add an object of your choice to enhance the story (surfboard, in this case). </td>
+  <td>Clean-up rotoscoping</td>
+  <td> video goes here </td>
+  <td>Cut out the 2 foreground characters and add an object of your choice to enhance the story (surfboard, in this case). </td>
   </tr>
 
 </table>
