@@ -84,11 +84,11 @@ https://github.com/szola-ux-media/digital-media-arts-portfolio/assets/155007494/
   </tr>
 
   <tr>
-    <td>"Music video" with graphic elements synced to music</td><td> 
+    <td>"Music video" with graphic elements synced to music. Volume ON!</td><td> 
 
 https://github.com/szola-ux-media/digital-media-arts-portfolio/assets/155007494/75d36166-67f0-47fd-add7-25c25f8e8133
 
-</td><td>Rotoscoped element taken from video shot on iPhone.  </td>
+</td><td>Rotoscoped element taken from video shot on iPhone.  <br>Valentine's Day content  </td>
   </tr>
 <tr>
   <td>Clean-up rotoscoping</td>
@@ -104,12 +104,17 @@ https://github.com/szola-ux-media/digital-media-arts-portfolio/assets/155007494/
 #### Procreate
 _Examples forthcoming_
 
-#### Hand-made animations 
+#### Hand-made / Hand-drawn animations 
 Assignment: \
 Develop a simple storyline of a flour sack using the Principles of Animation, and create a hand-drawn "pencil test" animation of that story.
 
+<img src="https://github.com/szola-ux-media/digital-media-arts-portfolio/assets/155007494/0ae5c2ee-d6c3-47a5-b5ae-f4b15c648664" width="400">
+
+
 Assignment: \
 Create a short gif utilizing the principles of motion. I created this using a needle-felted project. (Fiber arts is one of my hobbies.)
+<img src="https://github.com/szola-ux-media/digital-media-arts-portfolio/assets/155007494/c37e1859-6375-4794-b3f1-7aeb2f5b4b07" width="400">
+
  
 ### Image Editing / Adobe Photoshop
 
@@ -129,9 +134,9 @@ Assignment: \
 Create an ad with the following required elements for Hawaiian Airlines: photo of plane from Hawaiian Airlines fleet, photo from a specific location in Hawaii, photo from a specific location in Los Angeles, and provided logo and copy.
 2 options provided.
 
-<img src="https://github.com/szola-ux-media/digital-media-arts-portfolio/assets/155007494/5a381b31-584d-49a7-9dc4-931d6c5fc4cc" width="600">
+<img src="https://github.com/szola-ux-media/digital-media-arts-portfolio/assets/155007494/5a381b31-584d-49a7-9dc4-931d6c5fc4cc" width="400">
 
-<img src="https://github.com/szola-ux-media/digital-media-arts-portfolio/assets/155007494/a3edde0b-1872-4dd0-b62b-0dd86130caf5" width="600">
+<img src="https://github.com/szola-ux-media/digital-media-arts-portfolio/assets/155007494/a3edde0b-1872-4dd0-b62b-0dd86130caf5" width="400">
 
 Assignment: \
 "Multiplicity" image compositing
