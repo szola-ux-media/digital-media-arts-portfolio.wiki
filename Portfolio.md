@@ -118,7 +118,7 @@ Develop a simple storyline of a flour sack using the Principles of Animation, an
 
 
 Assignment: \
-Create a short gif utilizing the principles of motion. I created this using a needle-felted project. (Fiber arts is one of my hobbies.)
+Create a short gif incorporating the principles of motion. I created this using a needle-felted project. (Fiber arts is one of my hobbies.)
 
 <img src="https://github.com/szola-ux-media/digital-media-arts-portfolio/assets/155007494/c37e1859-6375-4794-b3f1-7aeb2f5b4b07" width="400">
 
