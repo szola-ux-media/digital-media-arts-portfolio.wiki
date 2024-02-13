@@ -11,9 +11,12 @@ Test video 1
 
 Test video 2
 <video src="https://user-images.githubusercontent.com/6877923/115474571-03c75800-a23e-11eb-8096-8973aad5fa9f.mp4">
+ 
+![thumbnail-demoreel2023](https://github.com/szola-ux-media/digital-media-arts-portfolio/assets/155007494/21affeda-5447-4ba2-8974-dfb7eb5bc417)
+
 
 Test video 3
-[![Little red riding hood](https://i.stack.imgur.com/XCRlR.png)](https://vimeo.com/3514904 "Little red riding hood - Click to Watch!")
+[![Szola UX Media Demo Reel 2023](https://github.com/szola-ux-media/digital-media-arts-portfolio/assets/155007494/21affeda-5447-4ba2-8974-dfb7eb5bc417)](https://vimeo.com/909788603 "Szola UX Demo Reel 2023 - Click to Watch!")
 
  
 ![]("https://13951-1.b.cdn12.com/sales-video-colt9.mp4")
