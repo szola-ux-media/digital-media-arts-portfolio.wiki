@@ -6,32 +6,16 @@
 
 This is my student portfolio as I just finished my certificate in Multimedia Arts on Dec 24, 2023.
 
-Test video 1
-<video src="https://13951-1.b.cdn12.com/sales-video-colt9.mp4">
-
-Test video 2
-<video src="https://user-images.githubusercontent.com/6877923/115474571-03c75800-a23e-11eb-8096-8973aad5fa9f.mp4">
- 
-![thumbnail-demoreel2023](https://github.com/szola-ux-media/digital-media-arts-portfolio/assets/155007494/21affeda-5447-4ba2-8974-dfb7eb5bc417)
-
-
-Test video 3
-[![Szola UX Media Demo Reel 2023](https://github.com/szola-ux-media/digital-media-arts-portfolio/assets/155007494/21affeda-5447-4ba2-8974-dfb7eb5bc417)](https://vimeo.com/909788603 "Szola UX Demo Reel 2023 - Click to Watch!")
-
- 
-![]("https://13951-1.b.cdn12.com/sales-video-colt9.mp4")
-
-https://13951-1.b.cdn12.com/sales-video-colt9.mp4
-
 <!-- this works
 <img src="https://13951-1.b.cdn12.com/originalbook.JPG">
 -->
 
 #### Student Demo Reel
 
-https://github.com/szola-ux-media/digital-media-arts-portfolio/assets/155007494/1086186d-6d72-4efb-8a7e-cec2a21e9fb1
+[![Szola UX Media Demo Reel 2023](https://github.com/szola-ux-media/digital-media-arts-portfolio/assets/155007494/21affeda-5447-4ba2-8974-dfb7eb5bc417)](https://vimeo.com/909788603 "Szola UX Demo Reel 2023 - Click to Watch!")
+ 
 
-My first demo reel, for my Video Production I course (see below). Edited in Adobe Premiere Pro. Shot on a 2017 low-end hand-held Sony camera phone. Course emphasis was on video production and story-telling, not equipment. _Please note this was my first attempt at video production work of any kind._
+My first demo reel, for my Video Production I course (see below). Edited in Adobe Premiere Pro. Shot on a 2017 low-end hand-held Sony camera phone. Course emphasis was on video production and story-telling, not equipment. _Please note this represents my first attempt at video production work of any kind._
 
 
 
@@ -57,6 +41,9 @@ Average Grade: **A** (94.2%) \
 ### Video Editing & Video Production
 
 Student Demo Reel shown [above](https://github.com/szola-ux-media/digital-media-arts-portfolio/wiki/Portfolio/_edit#student-demo-reel).
+ 
+
+[![Szola UX Media Video Editing horse sales video](https://github.com/szola-ux-media/digital-media-arts-portfolio/assets/155007494/92d146f1-87fe-4657-95b2-edc74b018e89)](https://13951-1.b.cdn12.com/sales-video-colt9.mp4 "Szola UX Video Editing Example - Click to Watch!")
 
 <table>
   <tr>
@@ -64,7 +51,7 @@ Student Demo Reel shown [above](https://github.com/szola-ux-media/digital-media-
   </tr>
   <tr>
     <td> Assignment: Editing to rhythm - syncing video to music </td>
-    <td> add video here </td>
+    <td> video goes here</td>
     <td>Sales video of horse. Video created from clips shot on iPhone and low-end Sony, sync'ed to music.</td></tr>
   </tr>
   <tr>
