@@ -6,6 +6,24 @@
 
 This is my student portfolio as I just finished my certificate in Multimedia Arts on Dec 24, 2023.
 
+Test video 1
+<video src="https://13951-1.b.cdn12.com/sales-video-colt9.mp4">
+
+Test video 2
+<video src="https://user-images.githubusercontent.com/6877923/115474571-03c75800-a23e-11eb-8096-8973aad5fa9f.mp4">
+
+Test video 3
+[![Little red riding hood](https://i.stack.imgur.com/XCRlR.png)](https://vimeo.com/3514904 "Little red riding hood - Click to Watch!")
+
+ 
+![]("https://13951-1.b.cdn12.com/sales-video-colt9.mp4")
+
+https://13951-1.b.cdn12.com/sales-video-colt9.mp4
+
+<!-- this works
+<img src="https://13951-1.b.cdn12.com/originalbook.JPG">
+-->
+
 #### Student Demo Reel
 
 https://github.com/szola-ux-media/digital-media-arts-portfolio/assets/155007494/1086186d-6d72-4efb-8a7e-cec2a21e9fb1
