@@ -49,8 +49,11 @@ add video here
  </td><td>Sales video of horse. Video created from clips shot on iPhone and low-end Sony, sync'ed to music.</td></tr>
   </tr>
   <tr>
-    <td>Commercial work: social media version of sales video for horse </td>
-    <td>Video goes here</td>
+    <td>Commercial work: social media version of sales video for horse </td><td>
+
+https://13951-1.b.cdn12.com/sales-video-colt9.mp4
+
+    </td>
     <td>Video edited for social media channels Tik Tok & Facebook</td>
   </tr>
 <tr>
