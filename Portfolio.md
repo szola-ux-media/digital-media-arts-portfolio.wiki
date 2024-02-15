@@ -17,9 +17,6 @@ This is my student portfolio as I just finished my certificate in Multimedia Art
 
 My first demo reel, for my Video Production I course (see below). Edited in Adobe Premiere Pro. Shot on a 2017 low-end hand-held Sony camera phone. Course emphasis was on video production and story-telling, not equipment. _Please note this represents my first attempt at video production work of any kind._
 
-
-
-
 ---
 
 **Education**: Professional Certificate in _Multimedia Arts_ \
@@ -40,35 +37,34 @@ Average Grade: **A** (94.2%) \
 
 ### Video Editing & Video Production
 
-Student Demo Reel shown [above](https://github.com/szola-ux-media/digital-media-arts-portfolio/wiki/Portfolio/_edit#student-demo-reel).
- 
+[Student Demo Reel shown above](https://github.com/szola-ux-media/digital-media-arts-portfolio/wiki/Portfolio/_edit#student-demo-reel)
 
-[![Szola UX Media Video Editing horse sales video](https://github.com/szola-ux-media/digital-media-arts-portfolio/assets/155007494/92d146f1-87fe-4657-95b2-edc74b018e89)](https://13951-1.b.cdn12.com/sales-video-colt9.mp4 "Szola UX Video Editing Example - Click to Watch!")
+---
+#### Assignment: Editing to rhythm - syncing video to music 
+[![Szola UX Media Video Editing horse sales video](https://github.com/szola-ux-media/digital-media-arts-portfolio/assets/155007494/92d146f1-87fe-4657-95b2-edc74b018e89)](https://13951-1.b.cdn12.com/sales-video-colt9.mp4 "Szola UX Video Editing Example - Click to Watch!")  
 
-<table>
-  <tr>
-    <th>Assignment</th><th>Work Sample</th><th>Comment</th>
-  </tr>
-  <tr>
-    <td> Assignment: Editing to rhythm - syncing video to music </td>
-    <td> video goes here</td>
-    <td>Sales video of gorgeous Knabstrupper Cross colt. Some videography and all video editing. Shot on iphone and low-end 2017 phone, no other equipment. Intended channels:  youtube and film; "presentation"-style.</td></tr>
-  </tr>
-  <tr>
-    <td>Commercial work: social media version of above sales video for horse </td>
-    <td>  Coming Soon </td>
-    <td>Video edited for social media channels Tik Tok & Facebook</td>
-  </tr>
-<tr>
-    <td>Assignment: Edit video and audio clips to meet the script shown here. A series of video clips were provided, as were links to free soundtracks. </td>
-    <td> video goes here    </td>
-    <td>
+**About**
+Sales video of gorgeous Knabstrupper Cross colt.  Intended channels: Youtube and film; "presentation"-style. 
+
+Work Done:  Some videography and all video editing. Shot on iphone and low-end 2017 phone, no other equipment.
+
+---
+
+#### Assignment: Social media version of above sales video for horse 
+Coming Soon  
+**About**
+Video edited for social media channels Tik Tok & Facebook 
+
+---  
+
+**Assignment:** Edit video and audio clips to meet the script. 
+
+**About**
+A series of video clips were provided, as were links to free soundtracks.  
+
+Work Done     
 I edited the provided video files, found suitable soundtracks and layered those audio files.
-Additionally, using artistic license, I re-interpreted (modified) this script to become an original editorial message about not feeding wild animals.</td>
-</tr>
-
-</table>
-
+Additionally, using artistic license, I re-interpreted (modified) this script to become an original editorial message about not feeding wild animals. 
 
  
 
@@ -178,6 +174,7 @@ Create a book cover using only text and no images
 
 ### 2004 - 2012
 Continuing Education courses in art and design: \
-&nbsp; &#128142; Maryland Institute College of Art, Baltimore, MD &nbsp; &#128142; Otis College of Art & Design, Los Angeles, CA
+ ▫️  Maryland Institute College of Art, Baltimore, MD \
+ ▫️ Otis College of Art & Design, Los Angeles, CA 
  
 
