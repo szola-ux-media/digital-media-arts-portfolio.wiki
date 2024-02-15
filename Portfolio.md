@@ -52,11 +52,11 @@ Student Demo Reel shown [above](https://github.com/szola-ux-media/digital-media-
   <tr>
     <td> Assignment: Editing to rhythm - syncing video to music </td>
     <td> video goes here</td>
-    <td>Sales video of horse. Video created from clips shot on iPhone and low-end Sony, sync'ed to music.</td></tr>
+    <td>Sales video of gorgeous Knabstrupper Cross colt. Some videography and all video editing. Shot on iphone and low-end 2017 phone, no other equipment. Intended channels:  youtube and film; "presentation"-style.</td></tr>
   </tr>
   <tr>
-    <td>Commercial work: social media version of sales video for horse </td>
-    <td> video file goes here</td>
+    <td>Commercial work: social media version of above sales video for horse </td>
+    <td>  Coming Soon </td>
     <td>Video edited for social media channels Tik Tok & Facebook</td>
   </tr>
 <tr>
