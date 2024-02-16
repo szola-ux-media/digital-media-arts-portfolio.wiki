@@ -41,12 +41,12 @@ Average Grade: **A** (94.2%) \
 
 ---
 #### Assignment: Editing to rhythm - syncing video to music 
-[![Szola UX Media Video Editing horse sales video](https://github.com/szola-ux-media/digital-media-arts-portfolio/assets/155007494/92d146f1-87fe-4657-95b2-edc74b018e89)](https://13951-1.b.cdn12.com/sales-video-colt9.mp4 "Szola UX Video Editing Example - Click to Watch!")  
+[![Szola UX Media Video Editing horse sales video](https://github.com/szola-ux-media/digital-media-arts-portfolio/assets/155007494/92d146f1-87fe-4657-95b2-edc74b018e89)](https://13951-1.b.cdn12.com/sales-video-colt9.mp4 "Szola UX Video Editing Example - Click to open new page")  
 
 **About**
 Sales video of gorgeous Knabstrupper Cross colt.  Intended channels: Youtube and film; "presentation"-style. 
 
-Work Done:  Some videography and all video editing. Shot on iphone and low-end 2017 phone, no other equipment.
+Work Done:  Some videography and all video editing. Shot on iphone and low-end 2017 phone, no other equipment. Premiere Pro.
 
 ---
 
@@ -57,16 +57,26 @@ Video edited for social media channels Tik Tok & Facebook
 
 ---  
 
-**Assignment:** Edit video and audio clips to meet the script. 
+**Assignment:** Edit video and audio clips to meet a provided script. Then, modify to tell a story of your choice. 
+
+[![thumbnail birds video editing](https://github.com/szola-ux-media/digital-media-arts-portfolio/assets/155007494/a4ec0417-99be-450c-a071-4a7e736ade15)](https://1-61-13951-1.b.cdn12.com/Szola_UX_Media-VE-sample2.mp4 "Szola UX Video Editing Example - click to open new page")  
 
 **About**
-A series of video clips were provided, as were links to free soundtracks.  
+A number of video clips were provided, as were links to free soundtracks.  
 
-Work Done     
-I edited the provided video files, found suitable soundtracks and layered those audio files.
-Additionally, using artistic license, I re-interpreted (modified) this script to become an original editorial message about not feeding wild animals. 
+Work Done: I selected from and edited the provided video files, found suitable soundtracks and layered those audio files. Then, using artistic license, I re-interpreted (modified) this script to become an original editorial message about not feeding wild animals. Premiere Pro.
 
- 
+ ---  
+
+**Assignment:** Edit provided video clips to tell the story of a house demolition.
+
+![thumbnail home video editing](https://github.com/szola-ux-media/digital-media-arts-portfolio/assets/155007494/397d3b7c-0205-4629-8f23-b3af2a985f40)
+
+[![thumbnail birds video editing](https://github.com/szola-ux-media/digital-media-arts-portfolio/assets/155007494/a4ec0417-99be-450c-a071-4a7e736ade15)](https://1-61-13951-1.b.cdn12.com/Szola_UX_Media-VE-sample1.mp4 "Szola UX Video Editing Example - click to open new page")  
+
+
+Work Done: I selected from and sequenced and edited the provided video files to take the viewer in and out for a clear story. Premiere Pro.
+
 
 
 ---
