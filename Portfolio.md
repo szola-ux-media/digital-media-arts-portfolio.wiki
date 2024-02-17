@@ -42,7 +42,7 @@ Average Grade: **A** (94.2%) \
 ---
 #### Assignment: Editing to rhythm - syncing video to music 
 
-[![vimeo thumb colt](https://github.com/szola-ux-media/digital-media-arts-portfolio/assets/155007494/56d9b79a-a5ba-4067-969a-815e466582ec)](https://13951-1.b.cdn12.com/sales-video-colt9.mp4 "Szola UX Video Editing Example - plays on new page")  
+[![vimeo thumb colt](https://github.com/szola-ux-media/digital-media-arts-portfolio/assets/155007494/56d9b79a-a5ba-4067-969a-815e466582ec)](https://vimeo.com/manage/videos/912296483 "Szola UX Video Editing Example - plays on new page")  
 
 **Description:** Tell a story with a clear beginning, middle and end. Find and use royalty-free music, and sync the video to the music. I decided to use this format to create a sales video for a Knabstrupper Cross colt (horse).  Intended channels: Youtube and film; "presentation"-style. 
 
