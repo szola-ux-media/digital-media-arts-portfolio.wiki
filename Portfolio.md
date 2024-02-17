@@ -140,9 +140,7 @@ Create an ad with the following required elements for Hawaiian Airlines: photo o
 <img src="https://github.com/szola-ux-media/digital-media-arts-portfolio/assets/155007494/a3edde0b-1872-4dd0-b62b-0dd86130caf5" width="400">
 
 Assignment: \
-"Multiplicity" image compositing
-
-Assignment: 4 images of yourself, telling a story of action. Shoot and use own photos.
+"Multiplicity" image compositing of 4 images of yourself, telling a story of action. Shoot and use own photos.
 
 <img src="https://github.com/szola-ux-media/digital-media-arts-portfolio/assets/155007494/2e338033-4fba-44ba-ba99-096e2c68e7e2" width="600">
 
@@ -155,7 +153,6 @@ Express the word using a font
 <img src="https://github.com/szola-ux-media/digital-media-arts-portfolio/assets/155007494/1b1e2b98-7429-4b05-a37c-06f0378981e2" width="600">
  
 <img src="https://github.com/szola-ux-media/digital-media-arts-portfolio/assets/155007494/a9b4d738-f21d-4942-9703-83396a7730c8" width="600">
-
 
 Assignment: \
 Create a book cover, using only text and no images, for a biography. Subject of your choice.
@@ -173,7 +170,7 @@ I chose William Cavendish, Duke of Newcastle, as the subject of the biography. H
 
 ---
 
-### 2004 - 2012
+### Sometime between 2004 and 2012
 Continuing Education courses in art and design: \
  ▫️  Maryland Institute College of Art, Baltimore, MD \
  ▫️ Otis College of Art & Design, Los Angeles, CA 
