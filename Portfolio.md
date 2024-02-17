@@ -123,8 +123,7 @@ Right: Create a short gif demonstrating stop motion, using "common household obj
 
 
 ↑ Assignment: \
-"Photosafari" poster of an imagined location for photographers 
-Shoot and use own photos, with the following provided assets: logo, image of camera lens.
+"Photosafari" poster of an imagined location for photographers. Shoot and use own photos, with the following provided assets: logo, image of camera lens.
 
 <img src="https://github.com/szola-ux-media/digital-media-arts-portfolio/assets/155007494/c726c2b4-c883-4820-8561-c961358d0fd3" width="600">
 
@@ -137,7 +136,7 @@ Movie poster for a fictitious movie, using colorization of a black & white image
 
 ↑ Assignment: \
 Create an ad with the following required elements for Hawaiian Airlines: photo of plane from Hawaiian Airlines fleet, photo from a specific location in Hawaii, photo from a specific location in Los Angeles, and provided logo and copy.
-2 options provided.
+Produced 2 options.
 
 <img src="https://github.com/szola-ux-media/digital-media-arts-portfolio/assets/155007494/2e338033-4fba-44ba-ba99-096e2c68e7e2" width="600">
 
