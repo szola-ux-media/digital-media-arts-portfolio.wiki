@@ -15,7 +15,7 @@ This is my student portfolio as I just finished my certificate in Multimedia Art
 [![Szola UX Media Demo Reel 2023](https://github.com/szola-ux-media/digital-media-arts-portfolio/assets/155007494/21affeda-5447-4ba2-8974-dfb7eb5bc417)](https://vimeo.com/909788603 "Szola UX Demo Reel 2023 - plays on new page")
  
 
-My first demo reel, for my Video Production I course (see below). Edited in Adobe Premiere Pro. Shot on a 2017 low-end hand-held Sony camera phone. Course emphasis was on video production and story-telling, not equipment. _Please note this represents my first attempt at video production work of any kind._
+My first demo reel, for my Video Production I course (see below). Edited in Adobe Premiere Pro. Shot on a 2017 low-end hand-held Sony camera phone. Course emphasis was on video production and story-telling, not equipment. Synced to royalty-free music.  _Please note this represents my first attempt at video production work of any kind._
 
 ---
 
@@ -44,7 +44,7 @@ Average Grade: **A** (94.2%) \
 
 [![vimeo thumb colt](https://github.com/szola-ux-media/digital-media-arts-portfolio/assets/155007494/56d9b79a-a5ba-4067-969a-815e466582ec)](https://13951-1.b.cdn12.com/sales-video-colt9.mp4 "Szola UX Video Editing Example - plays on new page")  
 
-**Description:** Tell a story with a clear beginning, middle end. Find and use royalty-free music, and sync the video to the music. I decided to use this format to create a sales video of gorgeous Knabstrupper Cross colt (horse).  Intended channels: Youtube and film; "presentation"-style. 
+**Description:** Tell a story with a clear beginning, middle and end. Find and use royalty-free music, and sync the video to the music. I decided to use this format to create a sales video of gorgeous Knabstrupper Cross colt (horse).  Intended channels: Youtube and film; "presentation"-style. 
 
 **Work Done:**  Some videography and all video editing. Shot on iphone and low-end 2017 phone, no other equipment. Premiere Pro.
 
@@ -57,12 +57,12 @@ Coming Soon
 
 ---  
 
-**Assignment:** Edit video and audio clips to follow a provided script. Then, modify to tell a story of your choice. 
+**Assignment:** Edit video and audio clips to follow a provided script. Then, modify to tell a story of your choice. Total length should be under 30 seconds.
 
 [![thumbnail birds VE playbut](https://github.com/szola-ux-media/digital-media-arts-portfolio/assets/155007494/54ddf6e8-aab5-4dff-bb78-79a078c607b1)
 ](https://1-61-13951-1.b.cdn12.com/Szola_UX_Media-VE-sample2.mp4 "Szola UX Video Editing Example - click to open new page")  
 
-**Description:** A number of video clips were provided, as were links to free soundtracks.  
+**Description:** A script and a number of video and audio clips were provided.
 
 **Work Done:** I selected from and edited the provided video files, found suitable soundtracks and layered those audio files. Then, for the creative portion, I made modifications to the sequence to become a story with an original editorial message about not feeding wild animals. Premiere Pro.
 
@@ -80,57 +80,48 @@ Work Done: Provided with video files, I selected, sequenced and edited a choice 
 ### Motion Graphics 
 #### Adobe After Effects
 
-<table>
-  <tr>
-    <th>Assigment</th><th>Work Sample</th><th>Comment</th>
-  </tr>
-  <tr>
-    <td> TV Bumper with rotoscoped element </td><td>
+**Assignment:** Music Video with graphic elements synced to music. Volume ON!  
 
-https://github.com/szola-ux-media/digital-media-arts-portfolio/assets/155007494/0a501ff7-002b-458e-a297-4addff244058
+https://github.com/szola-ux-media/digital-media-arts-portfolio/assets/155007494/75d36166-67f0-47fd-add7-25c25f8e8133 
 
- </td><td>Foo</td></tr>
-  </tr>
+Work Done: Created an original animation with original graphic elements and rotoscoping from provided video. Graphical elements sync'ed to music.
+    
+---
+**Assignment:**  TV Bumper with rotoscoped element
 
-  <tr>
-    <td>"Music video" with graphic elements synced to music. Volume ON!</td><td> 
+Coming Soon
 
-https://github.com/szola-ux-media/digital-media-arts-portfolio/assets/155007494/75d36166-67f0-47fd-add7-25c25f8e8133
+Work Done: Provided with some graphical elements and a video file, I created an animation and violator using rotoscoping. After Effects.
 
-</td><td>Rotoscoped element taken from video shot on iPhone.  <br>Valentine's Day content  </td>
-  </tr>
-<tr>
-  <td>Clean-up rotoscoping</td>
-  <td> video goes here </td>
-  <td>Cut out the 2 foreground characters and add an object of your choice to enhance the story (surfboard, in this case). </td>
-  </tr>
+---
+**Assignment:** Clean-up rotoscoping and add graphical element(s) to complete the story.
 
-</table>
+Coming Soon
 
+Work Done: Cut out the 2 foreground characters and added a basic surfboard to complete the story.
  
-
+---
 
 #### Procreate
-_Examples forthcoming_
+_Examples coming soon_
 
+---
 #### Hand-made / Hand-drawn animations 
-Assignment: \
-Develop a simple storyline of a flour sack using the Principles of Animation, and create a hand-drawn "pencil test" animation of that story.
 
 <img src="https://github.com/szola-ux-media/digital-media-arts-portfolio/assets/155007494/0ae5c2ee-d6c3-47a5-b5ae-f4b15c648664" width="400">
-
-
-Assignment: \
-Create a short gif incorporating the principles of motion. I created this using a needle-felted project. (Fiber arts is one of my hobbies.)
-
 <img src="https://github.com/szola-ux-media/digital-media-arts-portfolio/assets/155007494/c37e1859-6375-4794-b3f1-7aeb2f5b4b07" width="400">
 
- 
+**Assignments:**
+
+Left: Develop a simple storyline of a flour sack using the Principles of Animation, and create a hand-drawn "pencil test" animation of that story.
+Right: Create a short gif demonstrating stop motion, using "common household objects". I created this using one of my fiber arts projects.
+
+--- 
 ### Image Editing / Adobe Photoshop
 
 Assignment: \
 "Photosafari" poster of an imagined location for photographers 
-Shoot and use own photos, and the following provided assets: logo, image of camera lens.
+Shoot and use own photos, with the following provided assets: logo, image of camera lens.
 
 <img src="https://github.com/szola-ux-media/digital-media-arts-portfolio/assets/155007494/39e3f2a6-bf0c-434a-b40c-2de9d6b18cbc" width="600">
 
@@ -167,7 +158,10 @@ Express the word using a font
 
 
 Assignment: \
-Create a book cover using only text and no images
+Create a book cover, using only text and no images, for a biography. Subject of your choice.
+
+Description: \
+I chose William Cavendish, Duke of Newcastle, as the subject of the biography. He was a famous horse trainer as well as a prolific author; one of his books was an important guide on the training of horses. Cavendish was known for being ahead of his time in his treatment of horses and for having an irreverent streak. Below are 2 items that represent him and his work. Using these items, I created the following book cover to meet the requirements of this typography assignment.
 
 ![cavendish levade](https://github.com/szola-ux-media/digital-media-arts-portfolio/assets/155007494/0af4712d-e99f-40b5-9437-0df9d1ea2028)
 
