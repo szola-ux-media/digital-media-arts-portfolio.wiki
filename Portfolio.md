@@ -84,7 +84,7 @@ Work Done: Provided with video files, I selected, sequenced and edited a choice 
 
 https://github.com/szola-ux-media/digital-media-arts-portfolio/assets/155007494/75d36166-67f0-47fd-add7-25c25f8e8133 
 
-Work Done: Created an original animation with original graphic elements and rotoscoping from existing or new video. Graphical elements sync'ed to music. After Effects.
+Work Done: Created an original animation with original graphic elements and rotoscoping from selected video. Graphical elements sync'ed to music. After Effects.
     
 ---
 **Assignment:**  TV Bumper with rotoscoped element
