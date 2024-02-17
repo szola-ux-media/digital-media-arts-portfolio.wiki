@@ -44,7 +44,7 @@ Average Grade: **A** (94.2%) \
 
 [![vimeo thumb colt](https://github.com/szola-ux-media/digital-media-arts-portfolio/assets/155007494/56d9b79a-a5ba-4067-969a-815e466582ec)](https://13951-1.b.cdn12.com/sales-video-colt9.mp4 "Szola UX Video Editing Example - plays on new page")  
 
-**Description:** Tell a story with a clear beginning, middle and end. Find and use royalty-free music, and sync the video to the music. I decided to use this format to create a sales video of gorgeous Knabstrupper Cross colt (horse).  Intended channels: Youtube and film; "presentation"-style. 
+**Description:** Tell a story with a clear beginning, middle and end. Find and use royalty-free music, and sync the video to the music. I decided to use this format to create a sales video for a Knabstrupper Cross colt (horse).  Intended channels: Youtube and film; "presentation"-style. 
 
 **Work Done:**  Some videography and all video editing. Shot on iphone and low-end 2017 phone, no other equipment. Premiere Pro.
 
@@ -84,7 +84,7 @@ Work Done: Provided with video files, I selected, sequenced and edited a choice 
 
 https://github.com/szola-ux-media/digital-media-arts-portfolio/assets/155007494/75d36166-67f0-47fd-add7-25c25f8e8133 
 
-Work Done: Created an original animation with original graphic elements and rotoscoping from provided video. Graphical elements sync'ed to music.
+Work Done: Created an original animation with original graphic elements and rotoscoping from existing or new video. Graphical elements sync'ed to music. After Effects.
     
 ---
 **Assignment:**  TV Bumper with rotoscoped element
@@ -119,30 +119,30 @@ Right: Create a short gif demonstrating stop motion, using "common household obj
 --- 
 ### Image Editing / Adobe Photoshop
 
-Assignment: \
+<img src="https://github.com/szola-ux-media/digital-media-arts-portfolio/assets/155007494/39e3f2a6-bf0c-434a-b40c-2de9d6b18cbc" width="600">
+
+
+↑ Assignment: \
 "Photosafari" poster of an imagined location for photographers 
 Shoot and use own photos, with the following provided assets: logo, image of camera lens.
 
-<img src="https://github.com/szola-ux-media/digital-media-arts-portfolio/assets/155007494/39e3f2a6-bf0c-434a-b40c-2de9d6b18cbc" width="600">
-
-Assignment: \
-Movie poster for a fictitious movie, using colorization of a black & white image
-
 <img src="https://github.com/szola-ux-media/digital-media-arts-portfolio/assets/155007494/c726c2b4-c883-4820-8561-c961358d0fd3" width="600">
 
-
-Assignment: \
-Create an ad with the following required elements for Hawaiian Airlines: photo of plane from Hawaiian Airlines fleet, photo from a specific location in Hawaii, photo from a specific location in Los Angeles, and provided logo and copy.
-2 options provided.
+↑ Assignment: 
+Movie poster for a fictitious movie, using colorization of a black & white image
 
 <img src="https://github.com/szola-ux-media/digital-media-arts-portfolio/assets/155007494/5a381b31-584d-49a7-9dc4-931d6c5fc4cc" width="400">
 
 <img src="https://github.com/szola-ux-media/digital-media-arts-portfolio/assets/155007494/a3edde0b-1872-4dd0-b62b-0dd86130caf5" width="400">
 
-Assignment: \
-"Multiplicity" image compositing of 4 images of yourself, telling a story of action. Shoot and use own photos.
+↑ Assignment: \
+Create an ad with the following required elements for Hawaiian Airlines: photo of plane from Hawaiian Airlines fleet, photo from a specific location in Hawaii, photo from a specific location in Los Angeles, and provided logo and copy.
+2 options provided.
 
 <img src="https://github.com/szola-ux-media/digital-media-arts-portfolio/assets/155007494/2e338033-4fba-44ba-ba99-096e2c68e7e2" width="600">
+
+↑ Assignment: \
+"Multiplicity" image compositing of 4 images of yourself, telling a story of action. Shoot and use own photos.
 
 ### Typography
 Assignment: \
@@ -158,7 +158,7 @@ Assignment: \
 Create a book cover, using only text and no images, for a biography. Subject of your choice.
 
 Description: \
-I chose William Cavendish, Duke of Newcastle, as the subject of the biography. He was a famous horse trainer as well as a prolific author; one of his books was an important guide on the training of horses. Cavendish was known for being ahead of his time in his treatment of horses and for having an irreverent streak. Below are 2 items that represent him and his work. Using these items, I created the following book cover to meet the requirements of this typography assignment.
+I chose William Cavendish, Duke of Newcastle, as the subject of the biography. Considered the grandfather of the horse riding discipline known as dressage, Cavendish was a famous trainer who wrote one of the most important early manuals on the training of horses. Cavendish was known for being ahead of his time in his treatment of horses and for having an irreverent streak. Below are 2 items that represent him and his work. Using these items, I created the following book cover to meet the requirements of this typography assignment.
 
 ![cavendish levade](https://github.com/szola-ux-media/digital-media-arts-portfolio/assets/155007494/0af4712d-e99f-40b5-9437-0df9d1ea2028)
 
