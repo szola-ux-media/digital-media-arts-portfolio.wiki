@@ -12,7 +12,7 @@ This is my student portfolio as I just finished my certificate in Multimedia Art
 
 #### Student Demo Reel
 
-[![Szola UX Media Demo Reel 2023](https://github.com/szola-ux-media/digital-media-arts-portfolio/assets/155007494/21affeda-5447-4ba2-8974-dfb7eb5bc417)](https://vimeo.com/909788603 "Szola UX Demo Reel 2023 - Click to Watch!")
+[![Szola UX Media Demo Reel 2023](https://github.com/szola-ux-media/digital-media-arts-portfolio/assets/155007494/21affeda-5447-4ba2-8974-dfb7eb5bc417)](https://vimeo.com/909788603 "Szola UX Demo Reel 2023 - plays on new page")
  
 
 My first demo reel, for my Video Production I course (see below). Edited in Adobe Premiere Pro. Shot on a 2017 low-end hand-held Sony camera phone. Course emphasis was on video production and story-telling, not equipment. _Please note this represents my first attempt at video production work of any kind._
@@ -41,42 +41,39 @@ Average Grade: **A** (94.2%) \
 
 ---
 #### Assignment: Editing to rhythm - syncing video to music 
-[![Szola UX Media Video Editing horse sales video](https://github.com/szola-ux-media/digital-media-arts-portfolio/assets/155007494/92d146f1-87fe-4657-95b2-edc74b018e89)](https://13951-1.b.cdn12.com/sales-video-colt9.mp4 "Szola UX Video Editing Example - Click to open new page")  
 
-**About**
-Sales video of gorgeous Knabstrupper Cross colt.  Intended channels: Youtube and film; "presentation"-style. 
+[![vimeo thumb colt](https://github.com/szola-ux-media/digital-media-arts-portfolio/assets/155007494/56d9b79a-a5ba-4067-969a-815e466582ec)](https://13951-1.b.cdn12.com/sales-video-colt9.mp4 "Szola UX Video Editing Example - plays on new page")  
 
-Work Done:  Some videography and all video editing. Shot on iphone and low-end 2017 phone, no other equipment. Premiere Pro.
+**Description:** Tell a story with a clear beginning, middle end. Find and use royalty-free music, and sync the video to the music. I decided to use this format to create a sales video of gorgeous Knabstrupper Cross colt (horse).  Intended channels: Youtube and film; "presentation"-style. 
+
+**Work Done:**  Some videography and all video editing. Shot on iphone and low-end 2017 phone, no other equipment. Premiere Pro.
 
 ---
 
 #### Assignment: Social media version of above sales video for horse 
 Coming Soon  
-**About**
-Video edited for social media channels Tik Tok & Facebook 
+ 
+**Description:** Video edited for social media channels Tik Tok & Facebook 
 
 ---  
 
-**Assignment:** Edit video and audio clips to meet a provided script. Then, modify to tell a story of your choice. 
+**Assignment:** Edit video and audio clips to follow a provided script. Then, modify to tell a story of your choice. 
 
-[![thumbnail birds video editing](https://github.com/szola-ux-media/digital-media-arts-portfolio/assets/155007494/a4ec0417-99be-450c-a071-4a7e736ade15)](https://1-61-13951-1.b.cdn12.com/Szola_UX_Media-VE-sample2.mp4 "Szola UX Video Editing Example - click to open new page")  
+[![thumbnail birds VE playbut](https://github.com/szola-ux-media/digital-media-arts-portfolio/assets/155007494/54ddf6e8-aab5-4dff-bb78-79a078c607b1)
+](https://1-61-13951-1.b.cdn12.com/Szola_UX_Media-VE-sample2.mp4 "Szola UX Video Editing Example - click to open new page")  
 
-**About**
-A number of video clips were provided, as were links to free soundtracks.  
+**Description:** A number of video clips were provided, as were links to free soundtracks.  
 
-Work Done: I selected from and edited the provided video files, found suitable soundtracks and layered those audio files. Then, using artistic license, I re-interpreted (modified) this script to become an original editorial message about not feeding wild animals. Premiere Pro.
+**Work Done:** I selected from and edited the provided video files, found suitable soundtracks and layered those audio files. Then, for the creative portion, I made modifications to the sequence to become a story with an original editorial message about not feeding wild animals. Premiere Pro.
 
  ---  
 
-**Assignment:** Edit provided video clips to tell the story of a house demolition.
+**Assignment:** Edit provided video clips to tell the story of a house demolition, in under 30 seconds.
 
-![thumbnail home video editing](https://github.com/szola-ux-media/digital-media-arts-portfolio/assets/155007494/397d3b7c-0205-4629-8f23-b3af2a985f40)
-
-[![thumbnail birds video editing](https://github.com/szola-ux-media/digital-media-arts-portfolio/assets/155007494/a4ec0417-99be-450c-a071-4a7e736ade15)](https://1-61-13951-1.b.cdn12.com/Szola_UX_Media-VE-sample1.mp4 "Szola UX Video Editing Example - click to open new page")  
+[![thumbnail homewrecker VE playbut](https://github.com/szola-ux-media/digital-media-arts-portfolio/assets/155007494/f73a192d-9d57-450c-b14f-351b82b827c7)](https://1-61-13951-1.b.cdn12.com/Szola_UX_Media-VE-sample1.mp4 "Szola UX Video Editing Example - video plays on new page")  
 
 
-Work Done: I selected from and sequenced and edited the provided video files to take the viewer in and out for a clear story. Premiere Pro.
-
+Work Done: Provided with video files, I selected, sequenced and edited a choice of those files to take the viewer in and out for a continuous story. Leveled audio. Premiere Pro.
 
 
 ---
